@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "secscan-sast"
-version = "0.1.0"
+version = "0.1.1"
 description = "SAST engine for secrets, Shannon entropy, API paths, and CI quality gates"
 readme = "README.md"
 license = { text = "MIT" }
@@ -27,9 +27,12 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://saulofilho.github.io/secscan/"
+Homepage = "https://github.com/saulofilho/secscan-python"
 Repository = "https://github.com/saulofilho/secscan-python"
-SourceEngine = "https://github.com/saulofilho/secscan"
+Documentation = "https://github.com/saulofilho/secscan-python#readme"
+Changelog = "https://github.com/saulofilho/secscan-python/blob/main/CHANGELOG.md"
+Issues = "https://github.com/saulofilho/secscan-python/issues"
+"Source engine" = "https://github.com/saulofilho/secscan"
 
 [project.scripts]
 secscan = "secscan.cli:main"
